@@ -1,2 +1,3 @@
-# LifeOS2
+# LifeOS
 
+All-in-one health app — iOS.
